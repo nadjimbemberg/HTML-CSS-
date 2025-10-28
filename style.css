@@ -137,6 +137,10 @@ a {
   padding: 40px;
 }
 
+.témoignages h1 {
+    font-size: 2em;
+}
+
 footer {
   background: #1a1a1a;
   color: white;

@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif; /* écriture simple */
+  color: #333;
+  background-color: rgb(253, 246, 235);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+header nav {
+  list-style: none; /* enlève les points */
+  display: flex;    
+  gap: 40px;        /* espace entre les liens */
+  align-items: center;
+}
+
+header button {
+  padding: 10px 15px;
+  background: #e76f51;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: #1a1a1a;
+    
+}
+
+.hero {
+  background-image: url("https://bienmangerchezsoi.fr/wp-content/uploads/2025/08/histoire-de-la-pizza-napolitaine-3.jpg"); /* mets le bon nom */
+  background-size: cover;
+  background-position: center;
+  height: 80vh; /* prend presque tout l’écran */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero h1 { 
+    font-size: 3em;
+}
+
+.hero button {
+    padding: 13px 20px;
+    background: #e76f51;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.apprenez {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.apprenez h1 { 
+    font-size: 2em;
+}
+
+.compétences {
+    display: flex;
+    text-align: center;
+    padding: 40px 20px;
+    justify-content:center ;
+    display: flex;
+    gap: 80px;
+}
+
+.compétences img {
+    border-radius: 100%;
+    background-color: rgb(250, 242, 224); 
+    height: 60px;
+    padding: 13px;
+}
+.competences-cartes {
+    background-color: rgb(253, 253, 253);
+    width: 300px;
+    padding: 15px;
+    border-radius: 30px;
+    gap: 80px;
+}
+
+.cartes {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+}
+
+.cartes img {
+    height: 60px;
+    width: 60px;
+    border-radius: 100%;
+}
+.affiche {
+    display: flex;
+    text-align: center;
+    padding: 20px ;
+    background-color: white;
+    justify-content: center ;
+    display: flex;
+    width: 300px;
+    border-radius: 5%;
+    gap: 30px;
+}
+
+.histoire {
+  padding: 50px;
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+}
+
+.histoire h1 {
+    font-size: 2em;
+}
+
+.témoignages {
+  text-align: center;
+  padding: 40px;
+}
+
+footer {
+  background: #1a1a1a;
+  color: white;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+}
+ .histoires p {
+    line-height: 1.8;
+    padding: 0px 340px;
+    text-align: center;
+ } 
+
+ .cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+
+ .Card {
+   display: flex;
+   justify-content: center;
+   flex-direction: column;
+   align-items: start;
+}
